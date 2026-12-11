@@ -2,18 +2,37 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the accompanying article."
 title: "Illustrative case study: fake-normal and temporally consistent false data injection attacks on the IEEE 14-bus system"
 authors:
+  - family-names: Ndibwile
+    given-names: Jema David
+    email: jeman@cmu.edu
+    orcid: "https://orcid.org/0000-0002-7962-2237"
+    affiliation: "Carnegie Mellon University Africa"
+  - family-names: Ntung
+    given-names: Ngela Landon
+    orcid: "https://orcid.org/0009-0001-1402-3858"
+    affiliation: "Carnegie Mellon University Africa"
   - family-names: Mwinuka
-    given-names: Lunodzo
-  # add co-authors here
+    given-names: Lunodzo Justine
+    orcid: "https://orcid.org/0000-0002-9737-8514"
+    affiliation: "Technical University of Denmark (DTU)"
 license: MIT
-repository-code: "https://github.com/<user>/smartgrid-fake-normal-fdi"
+repository-code: "https://github.com/Lunodzo/smartgrid-fake-normal-fdi"
 preferred-citation:
   type: article
   title: "Adversarial Artificial Intelligence Threats in Smart Energy Grids: When Learning Systems Learn from the Attacker"
   authors:
+    - family-names: Ndibwile
+      given-names: Jema David
+      orcid: "https://orcid.org/0000-0002-7962-2237"
+      affiliation: "Carnegie Mellon University Africa"
+    - family-names: Ntung
+      given-names: Ngela Landon
+      orcid: "https://orcid.org/0009-0001-1402-3858"
+      affiliation: "Carnegie Mellon University Africa"
     - family-names: Mwinuka
-      given-names: Lunodzo
-    # add co-authors here
+      given-names: Lunodzo Justine
+      orcid: "https://orcid.org/0000-0002-9737-8514"
+      affiliation: "Technical University of Denmark (DTU)"
   journal: "Energy Reports"
   year: 2026
   notes: "Under review"

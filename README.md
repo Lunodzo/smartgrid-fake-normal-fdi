@@ -8,7 +8,7 @@ On the IEEE 14-bus system it shows:
 - **(B)** an attack consistent with both the measurement model **H** and the system dynamics **A**, which evades a Kalman-filter innovation test;
 - **(C)** the physical line overload that follows when the operator dispatches generation using the manipulated estimate.
 
-This code accompanies the paper *Adversarial Artificial Intelligence Threats in Smart Energy Grids: When Learning Systems Learn from the Attacker* (submitted to **Energy Reports**, under review). It reproduces every number, figure and table in the paper's illustrative numerical example.
+This code accompanies the paper *Adversarial Artificial Intelligence Threats in Smart Energy Grids: When Learning Systems Learn from the Attacker* (Ndibwile, Ntung and Mwinuka; submitted to **Energy Reports**, under review). It reproduces every number, figure and table in the paper's illustrative numerical example.
 
 ## Relation to the paper
 
