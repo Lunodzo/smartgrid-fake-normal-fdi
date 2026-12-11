@@ -1,0 +1,4 @@
+Scenario,Alarm at dispatch time,Perceived flow 2-4 (MW),Actual flow 2-4 (MW),Actual loading 2-4 (%),Dispatch G1/G2/G3/G6/G8 (MW),Dispatch cost (EUR/h)
+"No attack","No","50.0","50.1","100.2","219/8/31/0/0","5854.2"
+"Abrupt stealth attack","Yes","46.4","56.4","112.9","218/40/0/0/0","5549.1"
+"Temporally consistent attack","No","48.6","56.5","112.9","217/40/0/0/0","5555.8"

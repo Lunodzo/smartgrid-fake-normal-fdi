@@ -1,0 +1,4 @@
+Scenario,BDD alarms after t0 (%),Kalman NIS alarms after t0 (%),First NIS alarm (steps after t0),Windowed NIS alarms after t0 (%),Hidden flow at end (MW)
+"No attack","1.5","1.5","6","0.0","-0.1"
+"Abrupt stealth attack","1.5","79.0","0","100.0","8.0"
+"Temporally consistent attack","1.5","3.0","6","8.5","7.7"

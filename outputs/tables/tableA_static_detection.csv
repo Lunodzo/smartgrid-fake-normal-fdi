@@ -1,0 +1,5 @@
+Scenario,Mean ||a||/sigma,BDD detection (%),AE detection (%),Target-flow error (MW),Max state error (deg)
+"No attack","0.0","1.4","0.6","0.0","0.0"
+"Naive random injection","32.0","99.0","94.0","-0.1","1.0"
+"Classical stealth FDI (a = Hc)","98.4","1.4","100.0","-15.0","0.8"
+"Fake-normal generative FDI","21.0","1.4","1.2","-3.0","0.8"

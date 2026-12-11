@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Detection of static attacks on the IEEE 14-bus system (500 snapshots per scenario, 1\% false-alarm thresholds).}
+\label{tab:case_static}
+\footnotesize
+\begin{tabular}{lccccc}
+\toprule
+Scenario & Mean $\|\mathbf{a}\|/\sigma$ & BDD detection (\%) & AE detection (\%) & Target-flow error (MW) & Max state error (deg) \\
+\midrule
+No attack & 0.0 & 1.4 & 0.6 & 0.0 & 0.0 \\
+Naive random injection & 32.0 & 99.0 & 94.0 & -0.1 & 1.0 \\
+Classical stealth FDI ($\mathbf{a}=\mathbf{H}\mathbf{c}$) & 98.4 & 1.4 & 100.0 & -15.0 & 0.8 \\
+Fake-normal generative FDI & 21.0 & 1.4 & 1.2 & -3.0 & 0.8 \\
+\bottomrule
+\end{tabular}
+\end{table}

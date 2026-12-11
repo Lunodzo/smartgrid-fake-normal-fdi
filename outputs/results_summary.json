@@ -1,0 +1,154 @@
+{
+  "validation_vs_pandapower": {
+    "status": "ok",
+    "max_abs_flow_difference_MW": 8.881784197001252e-14
+  },
+  "settings": {
+    "seed": 2026,
+    "sigma_MW": 1.0,
+    "m": 34,
+    "n": 13,
+    "false_alarm_rate": 0.01,
+    "BDD_threshold": 38.93217268351607,
+    "AE_threshold": 0.6773610194929479,
+    "NIS_threshold": 56.06090874778906,
+    "target_line": "2-4",
+    "fake_normal_mean_norm_over_sigma": 21.31156485076298,
+    "fake_normal_AE_detection_pct": 0.6666666666666667
+  },
+  "partA": [
+    {
+      "Scenario": "No attack",
+      "Mean ||a||/sigma": 0.0,
+      "BDD detection (%)": 1.4000000000000001,
+      "AE detection (%)": 0.6,
+      "Target-flow error (MW)": 0.0,
+      "Max state error (deg)": 0.0
+    },
+    {
+      "Scenario": "Naive random injection",
+      "Mean ||a||/sigma": 31.972165603666486,
+      "BDD detection (%)": 99.0,
+      "AE detection (%)": 94.0,
+      "Target-flow error (MW)": -0.08185452849808934,
+      "Max state error (deg)": 0.9823938672112451
+    },
+    {
+      "Scenario": "Classical stealth FDI (a = Hc)",
+      "Mean ||a||/sigma": 98.37449284442889,
+      "BDD detection (%)": 1.4000000000000001,
+      "AE detection (%)": 100.0,
+      "Target-flow error (MW)": -15.000000000000021,
+      "Max state error (deg)": 0.7576793882810032
+    },
+    {
+      "Scenario": "Fake-normal generative FDI",
+      "Mean ||a||/sigma": 20.985332910603717,
+      "BDD detection (%)": 1.4000000000000001,
+      "AE detection (%)": 1.2,
+      "Target-flow error (MW)": -2.9954433766939013,
+      "Max state error (deg)": 0.7857838518348438
+    }
+  ],
+  "partB": [
+    {
+      "Scenario": "No attack",
+      "BDD alarms after t0 (%)": 1.5,
+      "Kalman NIS alarms after t0 (%)": 1.5,
+      "First NIS alarm (steps after t0)": 6,
+      "Windowed NIS alarms after t0 (%)": 0.0,
+      "Hidden flow at end (MW)": -0.061956346024247114
+    },
+    {
+      "Scenario": "Abrupt stealth attack",
+      "BDD alarms after t0 (%)": 1.5,
+      "Kalman NIS alarms after t0 (%)": 79.0,
+      "First NIS alarm (steps after t0)": 0,
+      "Windowed NIS alarms after t0 (%)": 100.0,
+      "Hidden flow at end (MW)": 7.994151800851884
+    },
+    {
+      "Scenario": "Temporally consistent attack",
+      "BDD alarms after t0 (%)": 1.5,
+      "Kalman NIS alarms after t0 (%)": 3.0,
+      "First NIS alarm (steps after t0)": 6,
+      "Windowed NIS alarms after t0 (%)": 8.5,
+      "Hidden flow at end (MW)": 7.684306065211663
+    }
+  ],
+  "partB_sweep": {
+    "budgets": [
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      0.75,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "hidden_MW": [
+      0.4374291375704513,
+      0.8748582751409026,
+      1.7497165502818053,
+      2.6245748254227097,
+      4.37429137570452,
+      6.561437063556771,
+      8.74858275140904,
+      13.122874127113542,
+      17.49716550281808
+    ],
+    "Abrupt stealth attack": [
+      1.3750000000000002,
+      1.7750000000000001,
+      14.000000000000002,
+      44.849999999999994,
+      99.85,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "Temporally consistent attack": [
+      1.25,
+      0.675,
+      1.925,
+      0.27499999999999997,
+      2.3500000000000005,
+      6.2250000000000005,
+      24.075000000000003,
+      69.39999999999999,
+      95.5
+    ]
+  },
+  "partC": [
+    {
+      "Scenario": "No attack",
+      "Alarm at dispatch time": false,
+      "Perceived flow 2-4 (MW)": 50.0,
+      "Actual flow 2-4 (MW)": 50.109546557613506,
+      "Actual loading 2-4 (%)": 100.21909311522701,
+      "Dispatch G1/G2/G3/G6/G8 (MW)": "219/8/31/0/0",
+      "Dispatch cost (EUR/h)": 5854.221155805277
+    },
+    {
+      "Scenario": "Abrupt stealth attack",
+      "Alarm at dispatch time": true,
+      "Perceived flow 2-4 (MW)": 46.364557807826756,
+      "Actual flow 2-4 (MW)": 56.43008761937036,
+      "Actual loading 2-4 (%)": 112.86017523874072,
+      "Dispatch G1/G2/G3/G6/G8 (MW)": "218/40/0/0/0",
+      "Dispatch cost (EUR/h)": 5549.083291316397
+    },
+    {
+      "Scenario": "Temporally consistent attack",
+      "Alarm at dispatch time": false,
+      "Perceived flow 2-4 (MW)": 48.6121928845243,
+      "Actual flow 2-4 (MW)": 56.468369330816365,
+      "Actual loading 2-4 (%)": 112.93673866163273,
+      "Dispatch G1/G2/G3/G6/G8 (MW)": "217/40/0/0/0",
+      "Dispatch cost (EUR/h)": 5555.77150634979
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\caption{Kalman-filter detection of abrupt and temporally consistent stealth attacks (attack starts at $t_0=100$).}
+\label{tab:case_temporal}
+\footnotesize
+\begin{tabular}{lccccc}
+\toprule
+Scenario & BDD alarms after t0 (\%) & Kalman NIS alarms after t0 (\%) & First NIS alarm (steps after t0) & Windowed NIS alarms after t0 (\%) & Hidden flow at end (MW) \\
+\midrule
+No attack & 1.5 & 1.5 & 6 & 0.0 & -0.1 \\
+Abrupt stealth attack & 1.5 & 79.0 & 0 & 100.0 & 8.0 \\
+Temporally consistent attack & 1.5 & 3.0 & 6 & 8.5 & 7.7 \\
+\bottomrule
+\end{tabular}
+\end{table}
