@@ -103,6 +103,20 @@ Generator costs and line limits in Part C are illustrative values, because the I
 
 This is an illustrative example, not a full benchmark. It uses a linear DC model, a simple Gaussian-mixture generator, and an attacker that knows H, A and the noise statistics. Stronger generative models or a nonlinear AC model would change the numbers but not the mechanisms shown.
 
+## References
+
+- Zimmerman, Murillo-Sánchez & Thomas (2011). MATPOWER. *IEEE Trans. Power Systems* 26(1). Source of the IEEE 14-bus data.
+- Thurner et al. (2018). pandapower. *IEEE Trans. Power Systems* 33(6). Used to validate the DC model.
+- Stott, Jardim & Alsaç (2009). DC power flow revisited. *IEEE Trans. Power Systems* 24(3).
+- Abur & Gómez Expósito (2004). *Power System State Estimation: Theory and Implementation*. Marcel Dekker.
+- Wang et al. (2020). Detection of FDI attacks using the autoencoder approach. *PMAPS 2020*.
+- Kim, Tong & Thomas (2015). Subspace methods for data attack on state estimation. *IEEE Trans. Signal Processing* 63(5).
+- Kwon, Liu & Hwang (2013). Stealthy deception attacks on cyber-physical systems. *ACC 2013*.
+- Tunga, Murguia & Ruths (2018). Tuning windowed chi-squared detectors for sensor attacks. *ACC 2018*.
+- Yuan, Li & Ren (2011). Modeling load redistribution attacks in power systems. *IEEE Trans. Smart Grid* 2(2).
+- Liang, Sankar & Kosut (2016). Consequences of FDI attacks on power system state estimation. *IEEE Trans. Power Systems* 31(5).
+- Pedregosa et al. (2011). Scikit-learn: machine learning in Python. *JMLR* 12. Autoencoder and Gaussian mixture.
+
 ## Licence and citation
 
 Released under the MIT licence (see `LICENSE`). If you use this code, please cite the article; see `CITATION.cff`.
